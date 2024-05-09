@@ -11,4 +11,3 @@ Here is my few live projects links:
 * [Vrinda Anandam Resort](https://www.vrindaanandam.in/)
 * [Dietitian Shreya](https://www.dietitianshreya.com/)
 * [IVR GURU](https://www.ivrguru.com/)
-* 
