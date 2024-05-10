@@ -3,6 +3,7 @@ Welcome to my Projects wiki!
 Here is my few live projects links: 
 
 * [KERC Efiling ](https://efiling.karnataka.gov.in/efiling/public/)
+* [Faster Orders](https://districtjudiciary.kar.nic.in/faster/public/)
 * [CMS KERC](https://efiling.karnataka.gov.in/kerc/public/)
 * [Karnataka Judiciary ](https://karnatakajudiciary.kar.nic.in/newwebsite/)
 * [Union Budget of India](https://www.indiabudget.gov.in/budget2020-21/index.php)
